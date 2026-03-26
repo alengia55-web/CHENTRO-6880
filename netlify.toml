@@ -1,0 +1,8 @@
+[build]
+  command = "bunx vite build --config vite.config.netlify.ts"
+  publish = "dist-netlify"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
